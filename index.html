@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glass Tic Tac Toe</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (CDNJS version) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-v0GzP8vA0QoJfY4JgC7N1m5BcbvD3fczsBuU7oT1p5TbMEKQhQmkTg9A3t89zSKt9oPvmZ/hv+r9vF2KDx9S3w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>❌ Glass Tic Tac Toe ⭕</h1>
+      <div class="theme-toggle" id="themeToggle">
+        <i class="fa-solid fa-sun"></i>
+      </div>
+    </header>
+
+    <div class="game-settings">
+      <button id="modeToggle">🎮 Play vs Computer</button>
+      <button id="resetBtn">🔄 Reset</button>
+    </div>
+
+    <div class="scoreboard">
+      <p>Player X: <span id="xWins">0</span></p>
+      <p>Player O: <span id="oWins">0</span></p>
+      <p>Draws: <span id="draws">0</span></p>
+    </div>
+
+    <div class="game-board" id="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+
+    <div class="popup" id="popup">
+      <p id="popupMessage">You Win 🎉</p>
+      <button id="closePopup">OK</button>
+    </div>
+
+    <footer>
+      <p>Made with 💙 by Marvellous | <span id="themeName">Glass Dark</span> Theme</p>
+    </footer>
+  </div>
+
+  <!-- Sound Effects -->
+  <audio id="clickSound" src="assets/click.mp3"></audio>
+  <audio id="winSound" src="assets/win.mp3"></audio>
+  <audio id="drawSound" src="assets/draw.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
